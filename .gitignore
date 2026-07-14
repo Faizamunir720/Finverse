@@ -1,0 +1,5 @@
+target/
+data/*.dat
+.DS_Store
+*.class
+nbproject/private/
