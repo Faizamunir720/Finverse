@@ -1,0 +1,34 @@
+Finverse UI sounds — Kenney.nl CC0 (no attribution required; commercial OK)
+
+Research notes (why these packs):
+  - Duolingo-style short affirmative chimes reward without delaying the next tap.
+  - Harsh buzzers raise perceived pressure (controlled gamification study) — we never
+    map quiz_wrong to Kenney error_* files; glass/soft tones only.
+  - Soft attack + short duration: Interface Audio guidance for repeated UI SFX.
+
+Sources imported:
+  Interface Sounds — https://kenney.nl/assets/interface-sounds
+    mirror: https://opengameart.org/content/interface-sounds (kenney_interfaceSounds.zip)
+  Casino Audio — https://kenney.nl/assets/casino-audio
+    mirror files: https://gamesounds.xyz (Kenney's Sound Pack / Casino Audio)
+
+Pixel / item language (drawn in-app, Kenney-adjacent chiptune vibe):
+  floating gold coins, vault jar, balance scale, chart squiggle, stars, brick masthead
+  — same particle language as the Vault Trail so lessons don't feel like another app.
+
+Event mapping:
+  ui_click       <- select_001 (padded ~0.12s, soft fade)
+  quiz_correct   <- confirmation_002 (~0.5s)
+  quiz_wrong     <- glass_002 (gentle; never error_*)
+  lesson_step    <- scroll_001 (trimmed ~0.3s)
+  unit_complete  <- confirmation_004 + chipLay mix (~1.5s)
+  badge_unlock   <- open_002 + pluck_002 (~0.5–0.8s)
+  level_up       <- maximize_006 + confirmation + bong (~2s)
+  deposit        <- chipLay1
+  withdraw       <- cardShove1
+  trade_buy      <- chipLay2
+  trade_sell     <- cardPlace1
+  market_open    <- bong_001 + confirmation_001
+  market_close   <- back_001 + glass_001
+
+Mute / volume: Profile → SETTINGS (prefs node finverse/audio)

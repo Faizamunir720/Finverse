@@ -1,5 +1,12 @@
 target/
-data/*.dat
+data/*.db
+data/*.db.*
+data/*.mv.db
+data/*.trace.db
+data/*.lock.db
+data/finverse.log
 .DS_Store
 *.class
 nbproject/private/
+.idea/
+*.iml
